@@ -27,7 +27,7 @@ Run the complete local build and browser suite from the repository root.
 npm test
 ```
 
-The suite verifies public exports, package contents and the complete browser suite using system Chrome (real audio). Before publishing, pack into `C:/dev/tmp/congratulations-release-<timestamp>`, install that tgz into an isolated consumer there, and verify the public entry. Publish the tgz as a GitHub Release `v<version>` from the tested, synchronized `main` SHA, then update consumers to its fixed release URL. Remove the temporary directory after verification.
+The suite verifies public exports, package contents and the complete browser suite using system Chrome (real audio). Before publishing, pack into `DEV_ROOT/tmp/congratulations-release-<timestamp>`, install that tgz into an isolated consumer there, and verify the public entry. Publish the tgz as a GitHub Release `v<version>` from the tested, synchronized `main` SHA, then update consumers to its fixed release URL. Remove the temporary directory after verification.
 
 Deployment and production browser checks run together:
 

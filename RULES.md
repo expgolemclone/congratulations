@@ -1,5 +1,7 @@
-- Preserve upstream-derived UI, typography, layouts, rendering, motion, and native interactions. They are exempt from React/Mantine unification and custom-UI restrictions. Share integration infrastructure, not the experience designs.
-- 共通の呼び出し契約はsrc/contracts/celebration.mjsを正本とし, consumerへ複製しない.
-- ノルマと正解の判定, 達成記録, 次問遷移は呼び出し元が管理する. 正解演出の定義, 表示, 効果音, 音声はsrc/feedbackを正本とし, consumerへ複製しない.
-- push前にnpm testを全件合格させ, deployとproduction検証まで完了する.
-- 静的assetsをWorkerの起動なしで配信し, 永続logとtraceは無効にする.
+# Rules
+
+- upstream 由来の UI, タイポグラフィ, レイアウト, 描画, モーション, ネイティブ操作はそのまま維持する. 共有するのは統合基盤のみとし, 体験デザイン自体は改変や共通化しない.
+- 共通の呼び出し契約は `src/contracts/celebration.mjs` を正本とし, consumer へ複製しない.
+- ノルマと正解の判定, 達成記録, 次問遷移は呼び出し元が管理する. 正解演出の定義, 表示, 効果音, 音声は `src/feedback` を正本とし, consumer へ複製しない.
+- 本番に影響する変更は push 前に `npm test` を全件合格させ, デプロイと本番検証まで完了する.
+- 静的 assets を Worker 起動なしで配信し, 永続 log と trace は無効にする.

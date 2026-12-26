@@ -8,7 +8,7 @@ import { experiences } from '../../src/achievement/experiences.mjs';
 import { celebration, verifyExperience } from '../helpers/experience-checks.mjs';
 import { verifyGraphics } from '../helpers/graphics-checks.mjs';
 
-const origin = 'https://kakomonn-congratulations.expgolemclone.workers.dev';
+const origin = 'https://congratulations.expgolemclone.workers.dev';
 const dist = new URL('../../dist/', import.meta.url);
 const response = await fetch(origin);
 assert.equal(response.status, 200);
